@@ -1,0 +1,36 @@
+# ─────────────────────────────────────────────────────────────
+# 2.4.2  Set GCP Credentials in Kestra KV Store
+# Run this ONCE to store your GCP config as KV pairs.
+# TODO: replace placeholder values before executing!
+# ─────────────────────────────────────────────────────────────
+id: 06_gcp_kv
+namespace: zoomcamp
+
+tasks:
+  - id: gcp_project_id
+    type: io.kestra.plugin.core.kv.Set
+    key: GCP_PROJECT_ID
+    kvType: STRING
+    value: your-gcp-project-id   # TODO: replace with your project ID
+
+  - id: gcp_location
+    type: io.kestra.plugin.core.kv.Set
+    key: GCP_LOCATION
+    kvType: STRING
+    value: europe-west2          # TODO: change region if needed
+
+  - id: gcp_bucket_name
+    type: io.kestra.plugin.core.kv.Set
+    key: GCP_BUCKET_NAME
+    kvType: STRING
+    value: your-unique-bucket-name  # TODO: must be globally unique
+
+  - id: gcp_dataset
+    type: io.kestra.plugin.core.kv.Set
+    key: GCP_DATASET
+    kvType: STRING
+    value: zoomcamp
+
+  # Store your service account JSON as a secret via Kestra UI
+  # Namespaced KV: namespace=zoomcamp, key=GCP_CREDS
+  # WARNING: never commit the actual JSON to Git!

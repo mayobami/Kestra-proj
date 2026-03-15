@@ -1,0 +1,6 @@
+# Docker volumes & logs
+*.log
+
+# Secrets (never commit these)
+*.env
+.env

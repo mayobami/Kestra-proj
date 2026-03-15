@@ -11,25 +11,25 @@ tasks:
     type: io.kestra.plugin.core.kv.Set
     key: GCP_PROJECT_ID
     kvType: STRING
-    value: your-gcp-project-id   # TODO: replace with your project ID
+    value: dezoomcamp-490120
 
   - id: gcp_location
     type: io.kestra.plugin.core.kv.Set
     key: GCP_LOCATION
     kvType: STRING
-    value: europe-west2          # TODO: change region if needed
+    value: europe-west2
 
   - id: gcp_bucket_name
     type: io.kestra.plugin.core.kv.Set
     key: GCP_BUCKET_NAME
     kvType: STRING
-    value: your-unique-bucket-name  # TODO: must be globally unique
+    value: dezoomcamp-mayobami
 
   - id: gcp_dataset
     type: io.kestra.plugin.core.kv.Set
     key: GCP_DATASET
     kvType: STRING
-    value: zoomcamp
+    value: ny_taxi
 
   # Store your service account JSON as a secret via Kestra UI
   # Namespaced KV: namespace=zoomcamp, key=GCP_CREDS
